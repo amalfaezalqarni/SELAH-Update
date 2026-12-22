@@ -1,0 +1,10 @@
+streamlit>=1.50
+pandas>=2.1
+plotly
+requests
+pillow
+numpy
+faster-whisper
+fpdf2>=2.8
+uharfbuzz
+pytest
